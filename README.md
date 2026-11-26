@@ -4,9 +4,7 @@ Cleans `data/orders_raw.csv`, explores it, draws charts and shows a Streamlit da
 
 ## Setup
 ```
-python -m venv .venv
-.venv\Scripts\Activate.ps1
-python -m pip install -r requirements.txt
+This project uses a Miniconda environment 
 ```
 
 ## Run

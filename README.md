@@ -2,9 +2,9 @@
 
 ## Dashboard Screenshots
 
-![Uploading dashboard.PNG…]()
+C:\Users\DELL\Downloads\order_insights_assignment\pictures\dashboard.PNG
 
-![Uploading dashboard1.PNG…]()
+C:\Users\DELL\Downloads\order_insights_assignment\pictures\dashboard1.PNG
 
 Cleans `data/orders_raw.csv`, explores it, draws charts and shows a Streamlit dashboard.
 

@@ -1,5 +1,10 @@
 # Order Insights Assignment
 
+## Dashboard Screenshots
+
+![Dashboard](pictures/dashboard.png)
+![Dashboard 2](pictures/dashboard1.png)
+
 Cleans `data/orders_raw.csv`, explores it, draws charts and shows a Streamlit dashboard.
 
 ## Setup

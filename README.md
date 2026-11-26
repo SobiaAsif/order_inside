@@ -1,11 +1,5 @@
 # Order Insights Assignment
 
-## Dashboard Screenshots
-
-C:\Users\DELL\Downloads\order_insights_assignment\pictures\dashboard.PNG
-
-C:\Users\DELL\Downloads\order_insights_assignment\pictures\dashboard1.PNG
-
 Cleans `data/orders_raw.csv`, explores it, draws charts and shows a Streamlit dashboard.
 
 ## Setup

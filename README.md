@@ -2,8 +2,9 @@
 
 ## Dashboard Screenshots
 
-(pictures/dashboard.png)
-(pictures/dashboard1.png)
+![Uploading dashboard.PNG…]()
+
+![Uploading dashboard1.PNG…]()
 
 Cleans `data/orders_raw.csv`, explores it, draws charts and shows a Streamlit dashboard.
 
